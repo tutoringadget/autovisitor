@@ -15,11 +15,18 @@
 ```
 3. Clone Repo
 ```
-  https://github.com/topibajaa/autovisitor.git
+  https://github.com/tutoringadget/autovisitor.git
 ```
-4. Run
+4. Go to the project directory
+```
+   cd autovisitor
+```
+5. Run
 ```
   python2 av.py
 ```
+   
+
+
 ## Sumber Kode
 [AutoVisitor](https://github.com/TlaZz/AutoVisitor)
